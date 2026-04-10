@@ -1,0 +1,11 @@
+a {
+ color: black;
+ background-color: grey;
+ padding: 8px ;
+ border-radius: 5px;
+}
+
+a:active{
+    background-color: red;
+    color: white;
+}
